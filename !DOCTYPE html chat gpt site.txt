@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gilson Social Media | Gestão de Instagram</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#0f172a;
+color:white;
+line-height:1.6;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#020617;
+position:sticky;
+top:0;
+}
+
+header h1{
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+.hero{
+text-align:center;
+padding:120px 20px;
+background:linear-gradient(135deg,#020617,#1e293b);
+}
+
+.hero h2{
+font-size:42px;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:600px;
+margin:auto;
+color:#cbd5f5;
+font-size:18px;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+background:#22c55e;
+padding:15px 30px;
+border-radius:8px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+.section{
+padding:80px 10%;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:50px;
+font-size:32px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:10px;
+}
+
+.card h3{
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+text-align:center;
+}
+
+.stat{
+background:#1e293b;
+padding:40px;
+border-radius:10px;
+}
+
+.stat h3{
+font-size:40px;
+color:#22c55e;
+}
+
+.cta{
+text-align:center;
+padding:100px 20px;
+background:#020617;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#020617;
+color:#94a3b8;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:18px;
+border-radius:50%;
+font-size:24px;
+text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Gilson Social Media</h1>
+
+<nav>
+<a href="#">Início</a>
+<a href="#servicos">Serviços</a>
+<a href="#portfolio">Portfólio</a>
+<a href="#contato">Contato</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>Transforme seu Instagram em uma máquina de atrair clientes</h2>
+
+<p>
+Gestão profissional de Instagram para empresas que querem crescer,
+ganhar seguidores reais e aumentar as vendas.
+</p>
+
+<a class="btn" href="https://wa.me/5549999999999">
+Falar no WhatsApp
+</a>
+
+</section>
+
+<section class="section">
+
+<h2>Resultados</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h3>+500</h3>
+<p>Seguidores novos por mês</p>
+</div>
+
+<div class="stat">
+<h3>12%</h3>
+<p>Taxa média de engajamento</p>
+</div>
+
+<div class="stat">
+<h3>90</h3>
+<p>Dias para resultados</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="servicos" class="section">
+
+<h2>Serviços</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Gestão de Instagram</h3>
+
+<p>
+Gerenciamento completo do seu perfil para transformar seguidores em clientes.
+</p>
+
+<ul>
+<li>Planejamento de conteúdo</li>
+<li>Publicação de posts</li>
+<li>Gestão de comentários</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Criação de Conteúdo</h3>
+
+<p>
+Posts profissionais que chamam atenção e geram engajamento.
+</p>
+
+<ul>
+<li>Design profissional</li>
+<li>Copy persuasiva</li>
+<li>Carrossel estratégico</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Crescimento Orgânico</h3>
+
+<p>
+Aumente seguidores reais interessados no seu negócio.
+</p>
+
+<ul>
+<li>Estratégia de crescimento</li>
+<li>Otimização do perfil</li>
+<li>Análise de métricas</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="portfolio" class="section">
+
+<h2>Portfólio</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Post Educativo</h3>
+
+<p>
+3 erros que fazem empresas perder clientes no Instagram
+</p>
+
+<p>
+2.4K curtidas<br>
+380 compartilhamentos<br>
+1200 salvamentos
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Post de Conversão</h3>
+
+<p>
+Mais clientes pelo Instagram
+</p>
+
+<p>
+650 cliques<br>
+15 novos leads<br>
+8 vendas
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Carrossel Viral</h3>
+
+<p>
+Como atrair clientes no Instagram
+</p>
+
+<p>
+5.8K curtidas<br>
+92 comentários<br>
+2000 compartilhamentos
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contato" class="cta">
+
+<h2>Quer mais clientes pelo Instagram?</h2>
+
+<p>
+Fale comigo no WhatsApp e vamos criar uma estratégia para o seu negócio crescer.
+</p>
+
+<a class="btn" href="https://wa.me/5549999999999">
+Falar no WhatsApp
+</a>
+
+</section>
+
+<footer>
+
+© Gilson Social Media  
+Gestão de Instagram que gera clientes
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5549999999999">
+💬
+</a>
+
+</body>
+</html>
